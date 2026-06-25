@@ -1,10 +1,13 @@
 package com.amigoscode;
 
+import jakarta.persistence.Entity;
+
 import java.util.Objects;
 
 /**
  * Created by fpolizzi on 6/25/26
  */
+@Entity
 public class Student {
 
     private Integer id;
