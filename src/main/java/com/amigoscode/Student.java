@@ -1,6 +1,7 @@
 package com.amigoscode;
 
 import jakarta.persistence.Entity;
+import jakarta.persistence.Id;
 
 import java.util.Objects;
 
@@ -10,6 +11,7 @@ import java.util.Objects;
 @Entity
 public class Student {
 
+    @Id
     private Integer id;
     private String firstName;
     private String lastName;
