@@ -1,7 +1,6 @@
 package com.amigoscode;
 
 import jakarta.persistence.*;
-import jakarta.persistence.criteria.CriteriaBuilder;
 
 import java.util.Objects;
 
@@ -21,7 +20,7 @@ public class Student {
             strategy = GenerationType.SEQUENCE,
             generator = "student_sequence"
     )
-    private Integer id;
+    private Long id;
     private String firstName;
     private String lastName;
     private Integer age;
@@ -30,7 +29,7 @@ public class Student {
     public Student() {
     }
 
-    public Student(Integer id,
+    public Student(Long id,
                    String firstName,
                    String lastName,
                    Integer age,
@@ -52,11 +51,11 @@ public class Student {
         this.email = email;
     }
 
-    public Integer getId() {
+    public Long getId() {
         return id;
     }
 
-    public void setId(Integer id) {
+    public void setId(Long id) {
         this.id = id;
     }
 
